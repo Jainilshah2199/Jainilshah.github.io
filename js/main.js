@@ -7,7 +7,7 @@
    2. Add the website "jainilshah.github.io"
    3. Copy the "Website ID" and paste it between the quotes below.
    Leave it empty to switch statistics off. */
-const UMAMI_WEBSITE_ID = "";
+const UMAMI_WEBSITE_ID = "99e9c4ef-c09e-454c-b099-9eb41b76a570";
 
 if (UMAMI_WEBSITE_ID) {
   const s = document.createElement("script");
